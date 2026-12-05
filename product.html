@@ -11,6 +11,7 @@
   <title>Беспроводные наушники — Учебный интернет-магазин</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
   <header class="site-header">
@@ -41,7 +42,17 @@
     <article class="product">
       <div class="product__gallery">
         <span class="product__badge">Скидка</span>
-        <img class="product__image" src="images/product-headphones.svg" alt="Беспроводные наушники" width="480" height="360">
+        <img
+          class="product__image"
+          src="images/headphones-640.jpg"
+          srcset="images/headphones-480.jpg 480w,
+                  images/headphones-640.jpg 640w,
+                  images/headphones-960.jpg 960w"
+          sizes="(max-width: 1023px) 100vw, 50vw"
+          alt="Беспроводные наушники"
+          width="640"
+          height="480"
+        >
       </div>
 
       <div class="product__info">
@@ -64,6 +75,7 @@
     <section class="section">
       <h2 class="section__title">Характеристики</h2>
 
+      <div class="table-wrapper">
       <table class="product-table">
         <caption class="product-table__caption">Характеристики товара</caption>
         <thead>
@@ -103,6 +115,7 @@
           </tr>
         </tbody>
       </table>
+      </div>
     </section>
 
     <aside class="aside-info">

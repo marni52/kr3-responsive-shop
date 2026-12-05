@@ -11,6 +11,7 @@
   <title>Учебный интернет-магазин</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
@@ -34,6 +35,7 @@
 
   <main>
     <section class="hero">
+      <div class="hero__content">
       <h1 class="hero__title">Учебный интернет-магазин</h1>
       <p class="hero__text">
         Это стартовая страница учебного frontend-проекта.
@@ -41,6 +43,18 @@
         интернет-магазина цифровой техники и аксессуаров.
       </p>
       <a class="button button--primary hero__button" href="#popular">Перейти к товарам</a>
+      </div>
+      <picture>
+        <source media="(min-width: 1200px)" srcset="images/hero-desktop.jpg">
+        <source media="(min-width: 768px)" srcset="images/hero-tablet.jpg">
+        <img
+          class="hero__image"
+          src="images/hero-mobile.jpg"
+          alt="Баннер магазина цифровой техники"
+          width="640"
+          height="360"
+        >
+      </picture>
     </section>
 
     <section class="section" id="advantages">
