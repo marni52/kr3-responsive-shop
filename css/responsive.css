@@ -284,3 +284,46 @@ main {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* ===============================
+   12. Доступность
+   =============================== */
+
+/* ссылка пропуска: видна только при фокусе с клавиатуры */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 1000;
+  padding: 8px 12px;
+  color: #ffffff;
+  background-color: #111111;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 16px;
+  color: #ffffff;
+}
+
+/* общий видимый фокус для всех интерактивных элементов */
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.site-nav__link:focus-visible,
+.button:focus-visible,
+.back-to-top:focus-visible,
+.order-form__input:focus-visible,
+.order-form__select:focus-visible,
+.order-form__textarea:focus-visible {
+  outline-width: 3px;
+}
+
+/* main получает фокус после перехода по skip-link — рамка не нужна */
+main:focus {
+  outline: none;
+}
