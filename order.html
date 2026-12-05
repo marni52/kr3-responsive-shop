@@ -11,6 +11,7 @@
   <title>Оформление заявки — Учебный интернет-магазин</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
   <script src="js/order.js" defer></script>
 </head>
 <body>
@@ -74,12 +75,12 @@
           </select>
         </div>
 
-        <div class="order-form__field">
+        <div class="order-form__field order-form__field--wide">
           <label class="order-form__label" for="page-comment">Комментарий</label>
           <textarea class="order-form__textarea" id="page-comment" name="comment" rows="4" placeholder="Например, удобное время для звонка"></textarea>
         </div>
 
-        <div class="order-form__field order-form__field--checkbox">
+        <div class="order-form__field order-form__field--checkbox order-form__field--wide">
           <label class="order-form__checkbox-label">
             <input class="order-form__checkbox" id="page-agreement" name="agreement" type="checkbox" required>
             Я согласен на обработку данных
@@ -91,7 +92,7 @@
           <button class="button button--secondary" type="reset">Очистить</button>
         </div>
 
-        <p class="success-message" id="page-success-message" role="status" hidden>
+        <p class="success-message order-form__field--wide" id="page-success-message" role="status" hidden>
           Заявка отправлена! Менеджер свяжется с вами в течение часа.
         </p>
       </form>
